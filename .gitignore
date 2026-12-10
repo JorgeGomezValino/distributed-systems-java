@@ -1,0 +1,14 @@
+.idea/
+*.iml
+.gradle/
+build/
+out/
+target/
+*.class
+*.jar
+*.log
+.DS_Store
+.env
+Usuarios.txt
+Amigos.txt
+Solicitudes.txt
